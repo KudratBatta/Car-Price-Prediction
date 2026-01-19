@@ -1,0 +1,12 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing:boarder-box;
+   background-color: black;
+}
+.bg-dark{
+   background-color:#faecdf;
+}
+.mt-50{
+ margin-top:50px;
+}
